@@ -41,3 +41,6 @@ steps:
 
 images:
   - 'australia-southeast1-docker.pkg.dev/sit737-26t1-vaghela-c2dd3a5/sit707-repo/sit707-ci-cd-java-app:$SHORT_SHA'
+
+options:
+  logging: CLOUD_LOGGING_ONLY
